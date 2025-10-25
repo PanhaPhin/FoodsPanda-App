@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "677832149705",
+    "project_id": "food-orders-44b5a",
+    "storage_bucket": "food-orders-44b5a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:677832149705:android:2885e714968db7d928db18",
+        "android_client_info": {
+          "package_name": "com.example.fristapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD91X7N9iVdO4ITDxhsdCRUJ3uEHY_x4M0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

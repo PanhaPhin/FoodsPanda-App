@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="12dp">
+
+    <!-- Item Image -->
+    <ImageView
+        android:id="@+id/cartImage"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:contentDescription="Item Image"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+    <!-- Delete Icon -->
+
+    <!-- Item Name -->
+
+    <ImageView
+        android:id="@+id/deleteButton"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_marginTop="64dp"
+        android:layout_marginEnd="12dp"
+        android:contentDescription="Delete"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/trash" />
+
+    <TextView
+        android:id="@+id/cartFoodName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Burger"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toEndOf="@id/cartImage"
+        app:layout_constraintTop_toTopOf="@id/cartImage"
+        app:layout_constraintEnd_toStartOf="@id/deleteButton"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp" />
+
+    <!-- Price -->
+    <TextView
+        android:id="@+id/cartitemPrice"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="$5"
+        app:layout_constraintStart_toStartOf="@id/cartFoodName"
+        app:layout_constraintTop_toBottomOf="@id/cartFoodName"
+        app:layout_constraintEnd_toEndOf="@id/cartFoodName" />
+
+    <!-- Minus Button -->
+    <ImageView
+        android:id="@+id/minusButton"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:background="@color/startColor"
+        android:contentDescription="Minus"
+        app:srcCompat="@drawable/minus"
+        app:layout_constraintTop_toBottomOf="@id/cartitemPrice"
+        app:layout_constraintStart_toStartOf="@id/cartitemPrice"
+        android:layout_marginTop="8dp" />
+
+    <!-- Quantity Text -->
+
+    <!-- Plus Button -->
+
+    <TextView
+        android:id="@+id/cartItemQuantity"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="8dp"
+        android:text="1"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/minusButton"
+        app:layout_constraintEnd_toStartOf="@id/plusButton"
+        app:layout_constraintStart_toEndOf="@id/minusButton"
+        app:layout_constraintTop_toTopOf="@id/minusButton"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <ImageView
+        android:id="@+id/plusButton"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_marginStart="20dp"
+        android:background="@color/startColor"
+        android:contentDescription="Plus"
+        app:layout_constraintBottom_toBottomOf="@id/minusButton"
+        app:layout_constraintStart_toEndOf="@id/cartItemQuantity"
+        app:layout_constraintTop_toTopOf="@id/minusButton"
+        app:layout_constraintVertical_bias="0.0"
+        app:srcCompat="@drawable/plus" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
